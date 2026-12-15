@@ -11,8 +11,8 @@ import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.Mod;
-import net.neoforged.neoforge.client.event.RegisterGuiLayersEvent;
-import net.neoforged.neoforge.client.gui.GuiLayer;
+import net.neoforged.neoforge.client.event.RegisterHudLayersEvent;
+import net.neoforged.neoforge.client.gui.HudLayer;
 
 @Mod(value = HoveringHotbar.MOD_ID, dist = Dist.CLIENT)
 public class HoveringHotbarNeoForgeClient {
@@ -25,11 +25,11 @@ public class HoveringHotbarNeoForgeClient {
 
     private static void registerLoadingHandlers(IEventBus eventBus) {
         // Our gui layer system does not support modded layers, so use the native event here.
-        eventBus.addListener((final RegisterGuiLayersEvent event) -> {
+        eventBus.addListener((final RegisterHudLayersEvent event) -> {
             for (Identifier identifier : HoveringHotbar.CONFIG.get(ClientConfig.class).hotbarGuiLayers) {
                 try {
-                    event.wrapLayer(identifier, (GuiLayer guiLayer) -> {
-                        return HoveringHotbarClient.getLayerWithTranslation(guiLayer::render)::extractRenderState;
+                    event.wrapLayer(identifier, (HudLayer hudLayer) -> {
+                        return HoveringHotbarClient.getLayerWithTranslation(hudLayer::render)::extractRenderState;
                     });
                 } catch (Exception exception) {
                     // NO-OP
