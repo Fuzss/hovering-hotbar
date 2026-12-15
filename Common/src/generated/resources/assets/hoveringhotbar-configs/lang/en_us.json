@@ -1,0 +1,14 @@
+{
+  "hoveringhotbar.configuration.hotbar_gui_layers": "Hotbar Gui Layers",
+  "hoveringhotbar.configuration.hotbar_gui_layers.button": "Edit",
+  "hoveringhotbar.configuration.hotbar_gui_layers.tooltip": "§eDefines a set of gui layers that should be shifted together with the hotbar.§r",
+  "hoveringhotbar.configuration.hotbar_offset": "Hotbar Offset",
+  "hoveringhotbar.configuration.hotbar_offset.button": "Edit",
+  "hoveringhotbar.configuration.hotbar_offset.tooltip": "§eHeight offset for the hotbar from the screen bottom.§r\n§6Value Range: > 0§r",
+  "hoveringhotbar.configuration.move_experience_above_bar": "Move Experience Above Bar",
+  "hoveringhotbar.configuration.move_experience_above_bar.button": "Edit",
+  "hoveringhotbar.configuration.move_experience_above_bar.tooltip": "§eMove the experience level display above the experience bar.§r\n§6Default Value: true§r\n§eRequires Restart: Game§r",
+  "hoveringhotbar.configuration.section.hoveringhotbar.client.toml": "%s Client Settings",
+  "hoveringhotbar.configuration.section.hoveringhotbar.client.toml.title": "%s Client Configuration",
+  "hoveringhotbar.configuration.title": "%s Configuration"
+}
